@@ -1,0 +1,12 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/dpkg.log
+
+    fields:
+      service: dpkg
+
+output.logstash:
+  enabled: true
+  hosts: ["logstash:5044"]
